@@ -1,0 +1,28 @@
+.errorContainer {
+    display: flex;
+    min-height: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+
+
+/* .startshopping {
+
+    position: relative;
+    margin-top: 1rem;
+    margin-left: 47%;
+} */
+
+.noOrdersDiv{ /* Adjust based on header height */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.add {
+    max-width: 350px;
+}

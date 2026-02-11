@@ -1,0 +1,112 @@
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+   background: linear-gradient(135deg, #eaf0fa 20%, #474a4e 70%, #020202 100%);
+}
+
+.signup-subtitle-footer {
+  font-size: 1.1rem;
+  color: rgb(64, 76, 88);
+  text-align: center;
+  margin: 0 0 16px 0;
+
+}
+.signup-card {
+  background: rgba(243, 243, 243, 0.9);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(52, 80, 132, 0.10),
+    0 1.5px 2.5px rgba(0, 0, 0, 0.03);
+  padding: 40px 32px 28px 32px;
+  min-width: 300px;
+  max-width: 550px;
+  min-height: 400px;
+  max-height: fit-content;
+  display: flex;
+  flex-direction: column;
+  user-select: none;
+
+}
+.signup-button {
+    
+  margin-bottom: 15px;
+  transform : translate(150%);
+  padding: 14px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 16px;
+  border: none;
+  width: 120px;
+  cursor: pointer;
+  color: white;
+  background: black;
+  box-shadow: 0 5px 5px 0 rgba(50, 52, 56, 0.8);
+  transition: all 0.3s ease;
+  user-select: none;
+}
+.signup-button:hover {
+  background: black;
+  box-shadow: 0 7px 24px 0 rgba(50, 52, 56, 0.8);
+}
+.register-Name{
+  width: 44%;
+  margin: 0 5px 0 0;
+  background: #f1f4fa;
+  color: #333;
+  border-radius: 20px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  margin-left: 17px;
+  margin-bottom: 14px;
+  padding: 12px 20px;
+  box-shadow: inset 4px 4px 8px #d6daf0, inset -4px -4px 8px #ffffff;
+  
+  transition: box-shadow 0.2s;
+  box-sizing: border-box;
+  outline-offset: 2px;
+  outline-color: #000000;
+}
+.register-input {
+ width: 90%;
+  background: #f1f4fa;
+  color: #333;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 11px 14px;
+  margin: 8px 0 15px 20px;
+  border-radius: 20px;
+  border: none;
+  box-shadow: inset 4px 4px 8px #d6daf0, inset -4px -4px 8px #ffffff;
+  user-select: text;
+  box-sizing: border-box;
+  outline-offset: 2px;
+  outline-color: #000000;
+}
+
+.register-password-input {
+  width: 90%;
+  background: #f1f4fa;
+  color: #333;
+  font-size: 1.05rem;
+  font-weight: 600;
+  padding: 11px 14px;
+  margin: 8px 0 15px 20px;
+  border-radius: 20px;
+  border: none;
+  box-shadow: inset 4px 4px 8px #d6daf0, inset -4px -4px 8px #ffffff;
+  user-select: text;
+  box-sizing: border-box;
+  outline-offset: 2px;
+  outline-color: #000000;
+}
+
+.register-input::placeholder,
+.register-Name::placeholder,
+.register-password-input::placeholder {
+  user-select: none;
+  color: #838b92;
+  font-weight: 500;
+}

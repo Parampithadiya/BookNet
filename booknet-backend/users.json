@@ -1,0 +1,70 @@
+[
+  {
+    "username": "demo",
+    "password": "password123",
+    "email": "demo@example.com",
+    "firstName": "Demo",
+    "lastName": "User",
+    "contactNo": "9876543210",
+    "addresses": [
+      {
+        "id": "1760251600034",
+        "line1": "demo address",
+        "city": "rajkot",
+        "state": "gujarat",
+        "zip": "360002"
+      }
+    ]
+  },
+  {
+    "username": "Param1602",
+    "password": "Param_1602",
+    "email": "param.pithadiya@gmail.com",
+    "firstName": "Param",
+    "lastName": "Pithadiya",
+    "contactNo": "7048898999",
+    "addresses": [
+      {
+        "id": "1760202175495",
+        "line1": "Keshav Villa-2, flat No. 402, Near Anjali school, Near Devpara shak market, kothariya main road",
+        "city": "rajkot",
+        "state": "gujarat",
+        "zip": "360002"
+      }
+    ]
+  },
+  {
+    "username": "Nish2912",
+    "password": "Nish_2912",
+    "email": "Nishthapithva@gmail.com",
+    "firstName": "Nishtha",
+    "lastName": "Pithva",
+    "contactNo": "9173650074",
+    "addresses": [
+      {
+        "id": "1760251697388",
+        "line1": "demo address",
+        "city": "rajkot",
+        "state": "gujarat",
+        "zip": "360002"
+      }
+    ]
+  },
+  {
+    "username": "Smit023",
+    "password": "Smit_023",
+    "email": "smit@gmail.com",
+    "firstName": "Smit",
+    "lastName": "Solanki",
+    "contactNo": "9033534246",
+    "addresses": [
+      {
+        "id": "1760332118301",
+        "line1": "demo address",
+        "city": "rajkot",
+        "state": "gujarat",
+        "zip": "360002"
+      }
+    ]
+  }
+]
